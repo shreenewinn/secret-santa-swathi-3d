@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b251a"><meta name="robots" content="noindex,nofollow"><title>Secret Santa · For Swati Y</title><meta name="description" content="A little Christmas magic, made just for Swati."><link rel="preload" href="assets/curtain.webp" as="image"><link rel="preload" href="assets/scene-flight-warm.webp" as="image"><link rel="preload" href="assets/santa.webp" as="image"><link rel="preload" href="assets/scratch-snowflake-coating.webp" as="image"><link rel="stylesheet" href="styles.css?v=21"><script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js"></script></head>
+<body>
+<main id="experience" inert aria-hidden="true">
+<section class="welcome" id="welcome" aria-label="Christmas welcome">
+ <div class="pinned-scene" id="pinnedScene">
+  <div class="scene-photo"><img class="clean-scene" src="assets/scene-flight-warm.webp" alt="Moonlit snowy Christmas village"><div class="sky-effects" id="skyEffects" aria-hidden="true"><div class="moon-glow"></div><div id="starField" class="stars"></div></div><canvas id="santaTrail" aria-hidden="true"></canvas><img id="santaFly" class="santa-fly" src="assets/santa.webp" alt="Santa and reindeer flying across the night sky"></div>
+  <div class="ride-overlay" id="ride"><img class="bike" id="bike" src="assets/bike-new.webp" alt="Original Santa motorcycle character"></div>
+  <button class="swipe" id="scrollRide" aria-label="Continue to the motorcycle reveal" hidden><span aria-hidden="true"></span></button>
+  <button class="swipe" id="scrollPull" aria-label="Continue to the Christmas surprise" hidden><span aria-hidden="true"></span></button>
+ </div>
+</section>
+<section class="pull paper-scene" id="pull" aria-label="Christmas greeting">
+ <div class="paper-flecks" aria-hidden="true"></div>
+ <div class="pull-stage" id="inlinePull">
+   <div class="note modern-note parchment-note"><div class="greeting" id="inlineGreeting" aria-hidden="true"><img class="merry-balloon-art" src="assets/merry-christmas-balloons.png" alt="Merry Christmas" width="900" height="540"></div><div class="parchment-door parchment-door-left" aria-hidden="true"></div><div class="parchment-door parchment-door-right" aria-hidden="true"></div><div class="seal-cover parchment-cover reference-pull" id="inlineCover"><span class="seal-thread" aria-hidden="true"></span><div class="reference-swing"><button class="pull-handle wax-seal" id="openPull" aria-label="Pull down the Christmas wax seal"></button><div class="reference-tassel" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div><div class="pull-caption" id="inlinePullCaption">Pull down to reveal</div><span class="reference-arrow" aria-hidden="true">↓</span></div></div>
+   <div class="transition garland-seam garland-bottom" id="pullDivider" hidden><img src="assets/pull-bottom-garland.webp" alt=""><div class="fairy-lights" aria-hidden="true"></div></div>
+ </div>
+</section>
+<section class="scratch" id="scratch" hidden>
+ <div class="heading reveal"><h2>Scratch below</h2></div>
+ <div class="scratch-panel" id="scratchPanel"><div class="red-room" aria-hidden="true"></div><model-viewer id="swati3D" src="assets/Swathi_Optimized.glb" camera-controls auto-rotate rotation-per-second="18deg" auto-rotate-delay="0" interaction-prompt="none" shadow-intensity="1" exposure="1.15" camera-orbit="0deg 78deg auto" min-camera-orbit="auto 40deg auto" max-camera-orbit="auto 120deg auto" alt="Rotatable 3D model of Swathi in a Christmas outfit"></model-viewer><span class="rotate-hint" aria-hidden="true">Drag to rotate</span><canvas id="scratchCanvas" aria-label="Scratch the green coating to reveal Swati"></canvas><div class="scratch-instruction" id="scratchInstruction" aria-hidden="true"></div></div>
+ <div class="scratch-controls" id="scratchControls"><p class="caption sr-only" id="scratchStatus" aria-live="polite">Scratch away the green layer.</p><button class="text-button keyboard-reveal" id="scratchAlternative">Reveal without scratching</button></div>
+</section>
+<section class="gift-section" id="gift" hidden>
+ <h2 class="reveal">Your Secret Santa<br>has a gift.</h2><p>Tap the box. Go on, open it!</p>
+ <div class="gift-display"><div class="gift-result" id="giftResult" hidden><div class="teaser-card"><div class="label">Gift Card</div><div class="amt">₹1,00,000</div><div class="small">Congratulations.</div><img class="card-snowflake" src="assets/gift-snowflake.svg" width="100" height="100" alt=""></div></div><button id="giftBox" class="gift-box" aria-label="Open the Christmas gift box"><span class="box-bottom"></span><span class="box-lid"></span><span class="box-light"></span></button></div>
+</section>
+<div class="transition festive-divider"><img src="assets/candy-stick.png" width="2048" height="124" alt=""></div>
+<section class="spin" id="spin" hidden>
+ <div class="caps">One last surprise</div><h2 class="reveal">Spin to find<br><em>your real gift.</em></h2><p>Let Santa decide your Christmas Gift.</p>
+ <div class="wheel-box" aria-label="Prize wheel with ₹1 Lakh, ₹1 Crore, ₹1K, and Try Again">
+  <div class="ring"></div><div class="wheel" id="wheel"><div class="wlabel t"><span>₹1 Lakh</span></div><div class="wlabel r"><span>₹1 Crore</span></div><div class="wlabel b"><span>₹1K</span></div><div class="wlabel l"><span>Try Again</span></div></div><div class="wheel-lights" aria-hidden="true"></div><button id="spinHub" class="hub" aria-label="Spin the prize wheel">Spin</button><div class="pointer" aria-hidden="true"><i></i></div>
+ </div>
+ <span class="subhint" id="spinStatus" aria-live="polite"></span>
+</section>
+<section class="voucher" id="voucher" hidden><div class="backdrop"></div><div class="bg-tree"></div><div class="inline-card-area" id="inlineCardArea"><h2>Your gift awaits.</h2><button class="btn white" id="reopenVoucher">Open gift card</button></div></section>
+<footer class="ending" hidden><div class="caps">With Christmas cheer</div><h3>Merry Christmas<br>Swathi Ma'am.</h3><p>From Kotha Srikanth, SAS Infra.</p></footer>
+</main>
+<div id="gate" class="gate" role="dialog" aria-modal="true" aria-label="Secret Santa invitation"><div class="door left"></div><div class="door right"></div><div class="gate-content"><button class="snow-btn" id="openGate" aria-label="Open Christmas gates"><img class="velvet-snowflake" src="assets/velvet-snowflake.webp" alt="" aria-hidden="true"></button><div class="gate-hint" id="gateHint">Tap to step inside</div></div></div>
+<dialog id="voucherDialog" class="experience-dialog voucher-dialog" aria-labelledby="voucherTitle">
+ <div class="modal"><div class="modal-top"><div class="caps" id="voucherEyebrow">Your gift awaits</div><button class="close" id="closeVoucher" aria-label="Close voucher">×</button></div><h2 id="voucherTitle">It's really yours.</h2><p id="voucherDescription">Enter the password to unlock your gift card details.</p>
+  <div class="card-light-stage"><div class="god-rays" aria-hidden="true"></div><div class="premium-card" id="premiumCard"><div class="brand">SECRET SANTA<br>GIFT CARD</div><div class="tinyflake">❄</div><div class="gift-icon" aria-hidden="true"><i></i><b></b></div><div class="owner">Swati Y</div><div class="number" id="voucherNumber">•••• •••• •••• ••••</div><div class="value">₹1,000</div><div class="words">One thousand rupees only</div></div></div>
+  <form id="voucherForm"><label class="field-label" for="password">Secret password</label><div class="password-wrap"><input id="password" autocomplete="off" placeholder="Enter password" type="password" required><button type="button" id="togglePassword" class="password-toggle">Show</button></div><button class="btn unlock" type="submit">Unlock my gift</button><p class="note-text" id="voucherError" aria-live="polite">Voucher details are hidden until verified.</p></form>
+  <div id="unlockedDetails" hidden><p class="code-pending">Gift card number will be added by your Secret Santa.</p><button class="btn unlock" id="finishGift">Finish</button></div>
+ </div>
+</dialog>
+<div id="failure" class="failure" role="status" hidden><img src="assets/santa.webp" alt=""><p>Oops! Santa is closing the gates.</p><small>Open again and try the password.</small></div>
+<div id="snow" class="global-snow" aria-hidden="true" hidden></div><canvas id="particles" aria-hidden="true"></canvas>
+<script src="app.js?v=21" defer></script>
+</body></html>
