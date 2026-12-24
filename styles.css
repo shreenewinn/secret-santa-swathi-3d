@@ -392,3 +392,11 @@ html.flight-lock body{touch-action:none}
 /* Alternate red and green bulbs around the existing rim. */
 .wheel-lights i:nth-child(odd){background:#ff3645;box-shadow:0 0 5px #ff304b,0 0 10px #f52040,0 0 15px #f52040}
 .wheel-lights i:nth-child(even){background:#44ee80;box-shadow:0 0 5px #4af084,0 0 10px #13cb5b,0 0 15px #13cb5b}
+
+/* Cinematic colored bulbs with a bright core and a broad red/green halo. */
+.wheel-lights i{width:7px;height:7px;background:#fff8ec;opacity:1;animation:cinematic-bulb 1.7s var(--delay) ease-in-out infinite alternate;filter:saturate(1.5)}
+.wheel-lights i::before{content:"";position:absolute;inset:-12px;border-radius:50%;background:radial-gradient(circle,currentColor 0,transparent 68%);filter:blur(5px);opacity:.75}
+.wheel-lights i:nth-child(odd){color:#ff2847;background:#ffe3df;box-shadow:0 0 4px 2px #fff4ef,0 0 10px 5px #ff304b,0 0 22px 9px #e90039,0 0 38px 14px #ff17477d}
+.wheel-lights i:nth-child(even){color:#28ff79;background:#e2ffe8;box-shadow:0 0 4px 2px #f3fff0,0 0 10px 5px #25e87a,0 0 22px 9px #00bf59,0 0 38px 14px #00ec7280}
+@keyframes cinematic-bulb{from{opacity:.78;filter:saturate(1.4) brightness(.85)}to{opacity:1;filter:saturate(1.8) brightness(1.3)}}
+@media(prefers-reduced-motion:reduce){.wheel-lights i{animation:none;opacity:1}}
